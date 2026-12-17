@@ -16,3 +16,5 @@ jobs:
       - name: test file exist
         run: test -f index.html
       
+      - name: validate js code
+        run: RUN node --check script.js
