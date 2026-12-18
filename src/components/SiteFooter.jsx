@@ -1,11 +1,11 @@
 function SiteFooter() {
   return (
-    <footer className="mx-auto flex min-h-[110px] w-[min(1200px,calc(100%-80px))] items-center justify-between text-[10px] text-[#78827a] max-[850px]:w-[min(100%-48px,680px)] max-[620px]:w-[calc(100%-40px)] max-[620px]:min-h-[125px] max-[620px]:flex-wrap max-[620px]:gap-2 max-[620px]:py-[23px]">
+    <footer className="mx-auto flex min-h-27.5 w-[min(1200px,calc(100%-80px))] items-center justify-between text-[10px] text-[#78827a] max-[850px]:w-[min(100%-48px,680px)] max-[620px]:w-[calc(100%-40px)] max-[620px]:min-h-31.25 max-[620px]:flex-wrap max-[620px]:gap-2 max-[620px]:py-5.75">
       <a
-        className="inline-flex items-center gap-[10px] font-display text-[17px] font-extrabold tracking-[-1.2px] text-ink"
+        className="inline-flex items-center gap-2.5 font-display text-[17px] font-extrabold tracking-[-1.2px] text-ink"
         href="#home"
       >
-        <span className="grid size-[25px] place-items-center rounded-full bg-green text-[17px] font-normal italic text-white [font-family:Georgia,serif]">
+        <span className="grid size-6.25 place-items-center rounded-full bg-green text-[17px] font-normal italic text-white [font-family:Georgia,serif]">
           d
         </span>
         daylight

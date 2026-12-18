@@ -21,9 +21,9 @@ const benefits = [
 
 function BenefitCard({ icon, iconClass, title, description }) {
   return (
-    <article className="min-h-[185px] rounded-[13px] border border-[#e8eae2] bg-white/50 px-[22px] py-[23px] max-[620px]:min-h-0 max-[620px]:p-5">
+    <article className="min-h-46.25 rounded-[13px] border border-[#e8eae2] bg-white/50 px-5.5 py-5.75 max-[620px]:min-h-0 max-[620px]:p-5">
       <span
-        className={`mb-5 grid size-[34px] place-items-center rounded-[10px] text-[17px] max-[620px]:mb-[15px] ${iconClass}`}
+        className={`mb-5 grid size-8.5 place-items-center rounded-[10px] text-[17px] max-[620px]:mb-3.75 ${iconClass}`}
         aria-hidden="true"
       >
         {icon}
@@ -31,7 +31,7 @@ function BenefitCard({ icon, iconClass, title, description }) {
       <h3 className="mb-2 font-display text-[15px] font-bold tracking-[-0.4px]">
         {title}
       </h3>
-      <p className="mb-0 max-w-[280px] text-[11px] leading-[1.7] text-[#68736d]">
+      <p className="mb-0 max-w-70 text-[11px] leading-[1.7] text-[#68736d]">
         {description}
       </p>
     </article>
@@ -41,7 +41,7 @@ function BenefitCard({ icon, iconClass, title, description }) {
 function BenefitsSection() {
   return (
     <section
-      className="mx-auto grid w-[min(1120px,calc(100%-80px))] grid-cols-3 gap-[18px] pb-[86px] pt-[15px] max-[850px]:w-[min(100%-48px,680px)] max-[620px]:w-[calc(100%-40px)] max-[620px]:grid-cols-1 max-[620px]:gap-3 max-[620px]:pb-[58px] max-[620px]:pt-0"
+      className="mx-auto grid w-[min(1120px,calc(100%-80px))] grid-cols-3 gap-4.5 pb-21.5 pt-3.75 max-[850px]:w-[min(100%-48px,680px)] max-[620px]:w-[calc(100%-40px)] max-[620px]:grid-cols-1 max-[620px]:gap-3 max-[620px]:pb-14.5 max-[620px]:pt-0"
       id="benefits"
     >
       {benefits.map((benefit) => (
