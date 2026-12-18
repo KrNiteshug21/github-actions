@@ -5,7 +5,7 @@ jobs:
     runs-on: Ubuntu-latest
 
     steps: 
-      - name: "Load code from repo"
+      - name: Load code from repo
         uses: actions/checkout@v4
 
       - name: setup node

@@ -1,0 +1,26 @@
+name: test-action
+on: 
+  push:
+    branches:
+      - dev
+jobs: 
+  build: 
+    runs-on: Ubuntu-latest
+
+    steps: 
+      - name: Load code from repo
+        uses: actions/checkout@v4
+
+      - name: setup node
+        uses: actions/setup-node@v4
+        with: 
+          node-version: 26.15.0
+        
+      - name: install dependencies
+        run: npm ci
+
+      - name: validate js code
+        run: npm run lint
+
+      - name: build project
+        run: npm run build
