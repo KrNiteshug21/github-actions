@@ -13,8 +13,11 @@ jobs:
         with: 
           node-version: 26.15.0
         
-      - name: test file exist
-        run: test -f index.html
-      
+      - name: install dependencies
+        run: npm ci
+
       - name: validate js code
-        run: node --check main.jsx
+        run: npm run lint
+
+      - name: build project
+        run: npm run build
