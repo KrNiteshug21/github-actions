@@ -1,11 +1,17 @@
 name: test-action
-on: push
+on: 
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
 jobs: 
   build: 
     runs-on: Ubuntu-latest
 
     steps: 
-      - name: "Load code from repo"
+      - name: Load code from repo
         uses: actions/checkout@v4
 
       - name: setup node
@@ -13,8 +19,11 @@ jobs:
         with: 
           node-version: 26.15.0
         
-      - name: test file exist
-        run: test -f index.html
-      
+      - name: install dependencies
+        run: npm ci
+
       - name: validate js code
-        run: node --check script.js
+        run: npm run lint
+
+      - name: build project
+        run: npm run build

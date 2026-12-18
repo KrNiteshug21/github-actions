@@ -1,0 +1,20 @@
+name: test-action
+on: push
+jobs: 
+  build: 
+    runs-on: Ubuntu-latest
+
+    steps: 
+      - name: "Load code from repo"
+        uses: actions/checkout@v4
+
+      - name: setup node
+        uses: actions/setup-node@v4
+        with: 
+          node-version: 26.15.0
+        
+      - name: test file exist
+        run: test -f index.html
+      
+      - name: validate js code
+        run: node --check script.js
